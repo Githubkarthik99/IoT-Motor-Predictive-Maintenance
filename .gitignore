@@ -1,0 +1,10 @@
+/build/
+/.west/
+*.elf
+*.hex
+*.bin
+*.uf2
+*.map
+*.pyc
+__pycache__/
+.DS_Store

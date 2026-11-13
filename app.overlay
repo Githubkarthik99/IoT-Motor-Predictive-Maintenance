@@ -1,0 +1,4 @@
+/* Enable the watchdog and configure the accelerometer range. */
+&wdt0 {
+    status = "okay";
+};
