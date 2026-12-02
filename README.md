@@ -54,7 +54,7 @@ flowchart LR
 ## Repository Structure
 
 ```text
-├── firmware/                              # Zephyr RTOS MCU application
+├── /                                      # Zephyr RTOS MCU application
 │   ├── CMakeLists.txt                     # Build configuration
 │   ├── prj.conf                           # Kconfig (BLE, CMSIS-DSP, stacks, WDT)
 │   └── src/
